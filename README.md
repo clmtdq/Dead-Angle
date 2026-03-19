@@ -12,7 +12,7 @@ Jeu 2D en Rust + Bevy centré sur un champ de vision (FOV) orienté selon la der
 
 ## Tech
 
-- Rust (edition 2024)
+- Rust (2024)
 - Bevy `0.18.1`
 
 ## Lancement
